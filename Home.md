@@ -9,18 +9,6 @@
 
 Welcome to the HYPERION project wiki. This documentation provides a comprehensive walkthrough of the system architecture, components, design decisions, and evolution of the project.
 
-## Table of Contents
-
-1. [Project Overview](#project-overview)
-2. [Getting Started](Getting-Started.md)
-3. [System Architecture](System-Architecture.md)
-4. [Core Components](Core-Components.md)
-5. [Physics & Simulation](Physics-and-Simulation.md)
-6. [Machine Learning Pipeline](Machine-Learning-Pipeline.md)
-7. [Design Decisions & Rationale](Design-Decisions.md)
-8. [Evolution & Changelog](Evolution-and-Changelog.md)
-9. [Future Roadmap](Future-Roadmap.md)
-
 ---
 
 ## Project Overview
@@ -54,24 +42,6 @@ HYPERION addresses these challenges through:
 | Mean Episode Reward | -50 to -100       | >50            |
 | Decision Latency    | N/A               | <100ms         |
 | Agent Scalability   | 5 agents          | 50+ agents     |
-
----
-
-## Quick Navigation
-
-### For New Users
-- [Getting Started](Getting-Started.md) - Installation and first steps
-- [Quick Demo](Getting-Started.md#quick-demo) - See HYPERION in action
-
-### For Developers
-- [System Architecture](System-Architecture.md) - Technical deep-dive
-- [Core Components](Core-Components.md) - Module documentation
-- [Design Decisions](Design-Decisions.md) - Why I built it this way
-
-### For Researchers
-- [Physics & Simulation](Physics-and-Simulation.md) - Scientific foundations
-- [Machine Learning Pipeline](Machine-Learning-Pipeline.md) - Algorithm details
-- [Future Roadmap](Future-Roadmap.md) - Open research directions
 
 ---
 
