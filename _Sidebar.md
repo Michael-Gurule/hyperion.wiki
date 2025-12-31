@@ -1,4 +1,6 @@
-## HYPERION Wiki
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/96906e00-9e64-4399-b194-072cf22ab0bd" alt="HYPERION">
+</p>  
 
 ### Getting Started
 - [Home](Home)
