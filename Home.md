@@ -34,13 +34,41 @@ HYPERION addresses these challenges through:
 4. **Hierarchical Decision Making**: Role-based policies enable specialized behaviors (scout, tracker, interceptor)
 5. **Guided Projectiles**: Proportional navigation bridges the speed gap between UAVs and targets
 
-### Key Achievements
+### Project Status
 
-| Metric              | Baseline (Random) | Trained Policy |
-| ------------------- | ----------------- | -------------- |
-| Interception Rate   | 0-10%             | >85%           |
-| Mean Episode Reward | -50 to -100       | >50            |
-| Decision Latency    | N/A               | <100ms         |
-| Agent Scalability   | 5 agents          | 50+ agents     |
+**Current Phase: Model Optimization & Testing**
 
+The HYPERION system architecture and training pipeline are complete. The model is currently undergoing systematic evaluation to explore optimal parameters and performance characteristics. 
+
+**Completed**
+
+* Multi-agent environment with 50+ agent swarm
+* ARSHI resilient sensing system (6 sensor modalities)
+* Hierarchical policy with GNN communication
+* Curriculum-based training pipeline
+* Evaluation and metrics framework
+
+**Active Testing**
+
+* **Swarm size:** Agent count scaling (5-100 agents)
+* **Agent dynamics:** Speed configurations and maneuverability limits
+* **Engagement modes:** Intercept type variations (direct, projectile, layered)
+* **Adversarial conditions:** Target evasion difficulty levels
+* **Resilience:** Sensor degradation and communication failure tolerance
+
+***
+
+
+<p align="center">
+<b>BUILT BY</b>
+</p><br>
+
+<p align="center">
+<img width="150" height="80" alt="150_80_pine_blue" src="https://github.com/user-attachments/assets/09e8ebee-de28-48b2-9e10-0ac33fbb0f5b" />
+</p><br>
+
+
+<p align="center">
+<b>HYPERION 2026 | Data: (Public)</b>
+</p>
 
