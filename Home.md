@@ -43,13 +43,4 @@ HYPERION addresses these challenges through:
 | Decision Latency    | N/A               | <100ms         |
 | Agent Scalability   | 5 agents          | 50+ agents     |
 
----
 
-<p align="center">
-<sub>BUILT BY</sub> 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ecb66c61-85c5-4d24-aaa3-99ddf2cd33cf" alt="MICHAEL GURULE">
-<p align="center">
-<b>Data Scientist | Machine Learning Engineer</b>
-<sub>HYPERION | Data: (Public)</sub>
-</p>
