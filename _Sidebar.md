@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/96906e00-9e64-4399-b194-072cf22ab0bd" alt="HYPERION">
+ <img width="300"  alt="HYPERION" src="https://github.com/user-attachments/assets/f24655b8-5b67-4dfd-b9bc-9175182c3817" />
 </p>  
 
 ### Getting Started
